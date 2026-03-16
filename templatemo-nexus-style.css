@@ -1636,3 +1636,6 @@ https://templatemo.com/tm-594-nexus-flow
         ::-webkit-scrollbar-thumb:hover {
             background: linear-gradient(var(--primary-pink), var(--primary-cyan));
         }
+html, body {
+    overflow-x: hidden;
+}
